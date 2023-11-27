@@ -13,6 +13,6 @@
 
 ### 팀원
 * 김\*민 marsh0522@naver.com 
-* 박\*현 (추가예정) 
+* 박\*현 jihyeonbag090@gmail.com
 * 하\*빈 4levelboy@gmail.com  
-* 장\*훈 (추가예정) 
+* 장\*훈 Zudqnreogkrry@gmail.com
