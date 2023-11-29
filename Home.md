@@ -6,9 +6,9 @@
 
 
 ### 참조
-* https://www.youtube.com/watch?v=ahhb5EjHleY (참조 영상)  
-* https://www.thingiverse.com/thing:953753/files (센트리 터렛 참조)   
-* https://www.youtube.com/watch?v=nvMih-ZmREQ (센트리 조립 영상)   
+* [참조 영상](https://www.youtube.com/watch?v=ahhb5EjHleY)  
+* [센트리 터렛 참조](https://www.thingiverse.com/thing:953753/files)  
+* [센트리 조립 영상](https://www.youtube.com/watch?v=nvMih-ZmREQ)  
 * (추가예정)  
 
 ### 팀원
