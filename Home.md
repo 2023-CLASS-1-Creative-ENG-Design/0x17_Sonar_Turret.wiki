@@ -13,8 +13,3 @@
 <img src = "https://github.com/2023-CLASS-1-Creative-ENG-Design/0x17_Sonar_Turret/assets/124416213/4a3f3d3c-4ba9-44c5-8242-3b8130fce43d" width="60%"></img>
 
 
-### 참조
-* [참조 영상](https://www.youtube.com/watch?v=ahhb5EjHleY)  
-* [센트리 터렛 참조](https://www.thingiverse.com/thing:953753/files)  
-* [센트리 조립 영상](https://www.youtube.com/watch?v=nvMih-ZmREQ)  
-
