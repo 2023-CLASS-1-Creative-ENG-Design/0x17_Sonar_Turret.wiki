@@ -9,7 +9,6 @@
 
 <img src = "https://github.com/2023-CLASS-1-Creative-ENG-Design/0x17_Sonar_Turret/assets/124416213/952de982-a956-418c-b9b4-15c374320e0a" width="60%"></img>
 
-### 설계 프로토타입
-<img src = "https://github.com/2023-CLASS-1-Creative-ENG-Design/0x17_Sonar_Turret/assets/124416213/4a3f3d3c-4ba9-44c5-8242-3b8130fce43d" width="60%"></img>
+
 
 
