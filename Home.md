@@ -18,9 +18,3 @@
 * [센트리 터렛 참조](https://www.thingiverse.com/thing:953753/files)  
 * [센트리 조립 영상](https://www.youtube.com/watch?v=nvMih-ZmREQ)  
 
-
-### 팀원
-* 김\*민 marsh0522@naver.com 
-* 박\*현 jihyeonbag090@gmail.com
-* 하\*빈 4levelboy@gmail.com  
-* 장\*훈 Zudqnreogkrry@gmail.com
